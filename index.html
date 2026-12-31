@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#050408">
+<title>أنا والله بحبك</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="bg-glow" aria-hidden="true"></div>
+<div class="bg-vignette" aria-hidden="true"></div>
+<div class="bg-grain" aria-hidden="true"></div>
+
+<main id="stage">
+
+  <!-- ========== 1. المقدمة ========== -->
+  <section class="scene scene--intro is-active" id="scene-intro" aria-label="المقدمة">
+    <div class="intro">
+      <p class="intro__line" id="introLine1">مش كل الحكايات بتنتهي لما الكلام يسكت...</p>
+      <p class="intro__line" id="introLine2">في كلام بيفضل جوانا، حتى بعد ما كل حاجة تتغير.</p>
+      <button class="btn-start" id="btnStart" type="button">ابدئي الحكاية</button>
+    </div>
+  </section>
+
+  <!-- ========== 2. مكالمة يوسف ========== -->
+  <section class="scene scene--film" id="scene-call" aria-label="المكالمة">
+    <div class="frame">
+      <div class="frame__video">
+        <video class="film" id="vidCall" playsinline preload="auto" poster="media/poster-call.jpg" src="media/scene2-call.mp4"></video>
+      </div>
+      <div class="frame__sub"><p class="sub" id="subCall" aria-live="polite"></p></div>
+    </div>
+  </section>
+
+  <!-- ========== 3. رد البنت ========== -->
+  <section class="scene scene--film" id="scene-reply" aria-label="الرد">
+    <div class="frame">
+      <div class="frame__video">
+        <video class="film" id="vidReply" playsinline preload="metadata" poster="media/poster-reply.jpg" src="media/scene3-reply.mp4"></video>
+      </div>
+      <div class="frame__sub"><p class="sub" id="subReply" aria-live="polite"></p></div>
+    </div>
+  </section>
+
+  <!-- ========== 4. قصيدة عمرو ========== -->
+  <section class="scene scene--film" id="scene-poem" aria-label="القصيدة">
+    <div class="frame">
+      <div class="frame__video">
+        <video class="film" id="vidPoem" playsinline preload="metadata" poster="media/poster-poem.jpg" src="media/scene4-poem.mp4"></video>
+      </div>
+      <div class="frame__sub"><p class="sub sub--title" id="subPoem" aria-live="polite"></p></div>
+    </div>
+  </section>
+
+  <!-- ========== 5. الرسالة الأخيرة ========== -->
+  <section class="scene scene--outro" id="scene-outro" aria-label="الرسالة الأخيرة">
+    <div class="outro">
+      <div class="outro__text" id="outroText"></div>
+      <p class="outro__final" id="outroFinal">أنا والله بحبك.</p>
+      <button class="btn-restart" id="btnRestart" type="button">من الأول</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- عناصر التحكم -->
+<button class="sound" id="btnSound" type="button" aria-label="الصوت" aria-pressed="false">
+  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+    <path id="soundOn" d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>
+    <path id="soundWaves" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    <path id="soundOff" d="M5 5l14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" style="display:none"/>
+  </svg>
+</button>
+
+<div class="dots" id="dots" aria-hidden="true">
+  <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+</div>
+
+<audio id="music" loop preload="auto" src="media/ambient.m4a"></audio>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
